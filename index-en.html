@@ -2,6 +2,13 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
+  <script>
+    (function () {
+      var lang = new URLSearchParams(location.search).get("lang");
+      if (lang === "en") location.replace("/index-en.html" + location.hash);
+      else if (lang === "fa") location.replace("/" + location.hash);
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />
@@ -20,6 +27,8 @@
   <meta property="og:title" content="MohammadReza Vazifeh | Full-Stack Developer (.NET)" />
   <meta property="og:description" content="MohammadReza Vazifeh, full-stack developer (.NET) and software architect in Shiraz. .NET 9/10, Clean Architecture, DDD, CQRS, Microservices, ALPR, and n8n." />
   <meta property="og:image" content="https://mohammadrezav.ir/assets/profile.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
   <meta property="og:image:alt" content="محمدرضا وظیفه — Mohammad Reza Vazifeh" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="fa_IR" />
@@ -146,12 +155,14 @@
         "name": "Mohammad Reza Vazifeh",
         "givenName": "Mohammad Reza",
         "familyName": "Vazifeh",
-        "alternateName": ["محمدرضا وظیفه", "محمد رضا وظیفه", "MohammadReza Vazifeh", "SirType", "SirTypeOfficial"],
+        "alternateName": ["محمدرضا وظیفه", "محمد رضا وظیفه", "MohammadReza Vazifeh", "MohammadReza Vazife", "Mohammad Reza Vazife", "Vazife", "Vazifeh", "SirType", "SirTypeOfficial"],
         "jobTitle": ["برنامه‌نویس فول‌استک .NET و معمار نرم‌افزار", "Full-Stack Developer (.NET)", "Full-Stack .NET Developer & Software Architect"],
         "url": "https://mohammadrezav.ir/",
         "image": {
           "@type": "ImageObject",
           "url": "https://mohammadrezav.ir/assets/profile.jpg",
+          "width": 1024,
+          "height": 1024,
           "caption": "محمدرضا وظیفه — Mohammad Reza Vazifeh"
         },
         "email": "mailto:mv6468@gmail.com",
@@ -160,10 +171,11 @@
           "https://www.linkedin.com/in/sirtype/",
           "https://github.com/SirTypeOfficial/",
           "https://x.com/SirTypeOfficial",
-          "https://t.me/mmaddev",
-          "https://mohammadrezav.ir/"
+          "https://t.me/mmaddev"
         ],
         "knowsAbout": ["C#", ".NET 9/10", "ASP.NET Core", "Clean Architecture", "DDD", "CQRS", "Microservices", "Python", "FastAPI", "ALPR", "n8n", "RabbitMQ", "Redis", "SignalR", ".NET MAUI", "Bit Platform"],
+        "knowsLanguage": ["fa", "en"],
+        "disambiguatingDescription": "Shiraz-based .NET / full-stack software developer",
         "homeLocation": {
           "@type": "Place",
           "address": {
@@ -193,7 +205,6 @@
 </head>
 <body class="bg-ink text-zinc-100 antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-black">Skip to content</a>
-
   <header class="nav-blur fixed inset-x-0 top-0 z-50">
     <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5">
       <a href="#top" class="flex items-center gap-3">
@@ -202,34 +213,32 @@
           <img src="assets/profile.jpg" width="40" height="40" alt="MohammadReza Vazifeh" class="h-10 w-10 rounded-full object-cover object-[center_36%] ring-1 ring-white/40" />
         </picture>
         <span class="text-sm font-semibold tracking-tight">
-          <span class="lang-fa">محمدرضا وظیفه</span>
           <span class="lang-en">Mohammad Reza Vazifeh</span>
         </span>
       </a>
       <nav class="hidden items-center gap-6 text-sm text-zinc-400 md:flex" aria-label="Primary">
+        <a href="#about" class="transition hover:text-white">About</a>
         <a href="#work" class="transition hover:text-white">
-          <span class="lang-fa">کارها</span><span class="lang-en">Work</span>
+          <span class="lang-en">Work</span>
         </a>
         <a href="#experience" class="transition hover:text-white">
-          <span class="lang-fa">سابقه</span><span class="lang-en">Experience</span>
+          <span class="lang-en">Experience</span>
         </a>
         <a href="#skills" class="transition hover:text-white">
-          <span class="lang-fa">مهارت‌ها</span><span class="lang-en">Skills</span>
+          <span class="lang-en">Skills</span>
         </a>
         <a href="#contact" class="transition hover:text-white">
-          <span class="lang-fa">تماس</span><span class="lang-en">Contact</span>
+          <span class="lang-en">Contact</span>
         </a>
       </nav>
       <div class="flex items-center gap-2">
-        <a href="/index-en.html" class="lang-fa rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-white/25 hover:bg-white/10" lang="en">EN</a>
         <a href="/" class="lang-en rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-white/25 hover:bg-white/10" lang="fa" aria-label="نسخه فارسی">FA</a>
         <a href="#contact" class="hidden rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-ink transition hover:bg-zinc-200 sm:inline-flex">
-          <span class="lang-fa">همکاری</span><span class="lang-en">Hire me</span>
+          <span class="lang-en">Hire me</span>
         </a>
       </div>
     </div>
   </header>
-
   <main id="main">
     <!-- HERO -->
     <section id="top" class="relative isolate min-h-[100svh] overflow-hidden pt-20">
@@ -238,26 +247,19 @@
       <div class="relative z-10 mx-auto flex min-h-[calc(100svh-5rem)] max-w-6xl flex-col justify-center px-5 pb-20 pt-10">
         <div class="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1.5 text-xs font-medium text-emerald-300">
           <span class="pulse-dot h-2 w-2 rounded-full bg-emerald-400"></span>
-          <span class="lang-fa">آماده همکاری</span>
           <span class="lang-en">Available for work</span>
         </div>
         <p class="mb-3 text-sm font-medium uppercase tracking-[0.22em] text-zinc-400">
-          <span class="lang-fa">شیراز · ایران</span>
           <span class="lang-en">Shiraz · Iran</span>
         </p>
         <h1 class="max-w-5xl text-3xl font-extrabold leading-[1.25] tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">MohammadReza Vazifeh | Full-Stack Developer (.NET)</h1>
         <p class="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-          <span class="lang-fa">مسیر دات‌نت از OOP و C# در ۱۳۹۲؛ پروداکشن تجاری از ۱۳۹۷. کار روزمره روی .NET 9/10، Clean Architecture، DDD، CQRS و Microservices؛ ALPR با Python و FastAPI؛ اتوماسیون با n8n، RabbitMQ، Redis و SignalR.</span>
           <span class="lang-en">The .NET path starts with OOP and C# in 2013; commercial production from 2018. Day-to-day: .NET 9/10, Clean Architecture, DDD, CQRS, and Microservices; ALPR with Python and FastAPI; automation with n8n, RabbitMQ, Redis, and SignalR.</span>
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-3">
           <a href="#work" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink transition hover:bg-zinc-200">
-            <span class="lang-fa">دیدن کارها</span><span class="lang-en">View work</span>
+            <span class="lang-en">View work</span>
             <i data-lucide="arrow-down-right" class="h-4 w-4"></i>
-          </a>
-          <a href="downloads/master-resume-fa.pdf" class="lang-fa inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-zinc-100 transition hover:border-white/30 hover:bg-white/10">
-            دانلود رزومه PDF
-            <i data-lucide="download" class="h-4 w-4"></i>
           </a>
           <a href="downloads/master-resume-en.pdf" class="lang-en inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-zinc-100 transition hover:border-white/10 hover:bg-white/10">
             Download resume PDF
@@ -267,38 +269,42 @@
         <ul class="mt-14 grid max-w-3xl grid-cols-2 gap-4 sm:grid-cols-4">
           <li class="glass rounded-2xl p-4">
             <div class="text-2xl font-bold text-white">8+</div>
-            <div class="mt-1 text-xs text-zinc-400"><span class="lang-fa">سال پروداکشن</span><span class="lang-en">yrs production</span></div>
+            <div class="mt-1 text-xs text-zinc-400"><span class="lang-en">yrs production</span></div>
           </li>
           <li class="glass rounded-2xl p-4">
             <div class="text-2xl font-bold text-white">200k+</div>
-            <div class="mt-1 text-xs text-zinc-400"><span class="lang-fa">کاربر در بعضی شهرها</span><span class="lang-en">users in some cities</span></div>
+            <div class="mt-1 text-xs text-zinc-400"><span class="lang-en">users in some cities</span></div>
           </li>
           <li class="glass rounded-2xl p-4">
             <div class="text-2xl font-bold text-white">.NET 10</div>
-            <div class="mt-1 text-xs text-zinc-400"><span class="lang-fa">هسته روزمره</span><span class="lang-en">daily core</span></div>
+            <div class="mt-1 text-xs text-zinc-400"><span class="lang-en">daily core</span></div>
           </li>
           <li class="glass rounded-2xl p-4">
             <div class="text-2xl font-bold text-white">MAUI</div>
-            <div class="mt-1 text-xs text-zinc-400"><span class="lang-fa">کلاینت کراس‌پلتفرم</span><span class="lang-en">cross-platform</span></div>
+            <div class="mt-1 text-xs text-zinc-400"><span class="lang-en">cross-platform</span></div>
           </li>
         </ul>
       </div>
     </section>
-
+    <section id="about" class="relative mx-auto max-w-6xl px-5 py-24">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300/80">Shiraz, Iran</p>
+      <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">About Mohammad Reza Vazifeh</h2>
+      <div class="bento-card glass mt-8 rounded-3xl p-6 md:p-8" data-tilt>
+        <p class="max-w-3xl text-sm leading-relaxed text-zinc-300 sm:text-base">Mohammad Reza Vazifeh, محمدرضا وظیفه, is a full-stack software developer in Shiraz, Iran. The same name is also written MohammadReza Vazifeh, MohammadReza Vazife, and sometimes just Vazife. Most of his work is backend .NET: ASP.NET Core on .NET 9 and .NET 10, Clean Architecture, and microservices arranged with DDD and CQRS. On the frontend he uses Blazor, including Blazor Hybrid, beside .NET MAUI clients. He started with OOP and C# in 2013, and commercial production began in 2018. Systems that reached users include municipal school transport with ALPR in Python and FastAPI, a gold ERP that can issue invoices offline, and product search connected to n8n. He has also built a few .NET samples that implement a smart contract inside the project.</p>
+      </div>
+    </section>
     <!-- WORK / BENTO -->
     <section id="work" class="relative mx-auto max-w-6xl px-5 py-24">
       <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300/80">
-            <span class="lang-fa">پروژه‌های شاخص</span><span class="lang-en">Flagship work</span>
+            <span class="lang-en">Flagship work</span>
           </p>
           <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            <span class="lang-fa">سیستم‌هایی که تا تولید رفته‌اند</span>
             <span class="lang-en">Systems that shipped to production</span>
           </h2>
         </div>
       </div>
-
       <div class="grid grid-cols-1 gap-4 md:grid-cols-6 md:grid-rows-2">
         <!-- Ayar Plus - large -->
         <article class="bento-card glass group col-span-1 rounded-3xl p-6 md:col-span-4 md:row-span-2 md:p-8" data-tilt>
@@ -308,14 +314,12 @@
                 <i data-lucide="gem" class="h-3.5 w-3.5 text-emerald-300"></i>
                 .NET MAUI · .NET 10
               </span>
-              <span class="text-xs text-zinc-500"><span class="lang-fa">پاره‌وقت / دورکار</span><span class="lang-en">Part-time / Remote</span></span>
+              <span class="text-xs text-zinc-500"><span class="lang-en">Part-time / Remote</span></span>
             </div>
             <h3 class="text-2xl font-bold tracking-tight sm:text-3xl">
-              <span class="lang-fa">ERP طلا با فاکتور آفلاین — عیار پلاس</span>
               <span class="lang-en">Offline gold ERP — Ayar Plus</span>
             </h3>
             <p class="mt-4 max-w-xl text-sm leading-relaxed text-zinc-300 sm:text-base">
-              <span class="lang-fa">فرانت ERP طلا برای بازار کویت: موجودی، محاسبات طلا، حسابداری، صدور فاکتور آنلاین و آفلاین با صف درخواست، اسکن Civil ID، و انتشار Android و iOS با CI/CD.</span>
               <span class="lang-en">Gold ERP frontend for the Kuwait market: inventory, gold math, accounting, online and offline invoicing with a request queue, Civil ID scanning, and Android / iOS store releases through CI/CD.</span>
             </p>
             <ul class="mt-auto flex flex-wrap gap-2 pt-8 text-xs text-zinc-400">
@@ -326,7 +330,6 @@
             </ul>
           </div>
         </article>
-
         <!-- Pazhoohan -->
         <article class="bento-card glass col-span-1 rounded-3xl p-6 md:col-span-2" data-tilt>
           <div class="relative z-10">
@@ -335,16 +338,13 @@
               Onion · FastAPI
             </span>
             <h3 class="mt-4 text-xl font-bold">
-              <span class="lang-fa">سرویس مدارس و ALPR</span>
               <span class="lang-en">School transport &amp; ALPR</span>
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-              <span class="lang-fa">پلتفرم شهرداری‌ها با بیش از ۲۰۰ هزار کاربر در بعضی شهرها؛ پلاک‌خوان با Python و FastAPI؛ سفیر مهر با Kotlin و Capacitor.</span>
               <span class="lang-en">Municipal platform with 200k+ users in some cities; ALPR with Python and FastAPI; Safir Mehr on Kotlin and Capacitor.</span>
             </p>
           </div>
         </article>
-
         <!-- BahamShop -->
         <article class="bento-card glass col-span-1 rounded-3xl p-6 md:col-span-2" data-tilt>
           <div class="relative z-10">
@@ -353,16 +353,13 @@
               ASP.NET Core 9
             </span>
             <h3 class="mt-4 text-xl font-bold">
-              <span class="lang-fa">جستجو و n8n — باهم‌شاپ</span>
               <span class="lang-en">Search &amp; n8n — BahamShop</span>
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-              <span class="lang-fa">بک‌اند جستجو با Clean Architecture و کش؛ پایپ‌لاین n8n برای محتوای محصول؛ درآمد از ماه اول.</span>
               <span class="lang-en">Search backend with Clean Architecture and caching; n8n pipelines for product copy; first-month revenue.</span>
             </p>
           </div>
         </article>
-
         <!-- Parsia -->
         <article class="bento-card glass col-span-1 rounded-3xl p-6 md:col-span-3" data-tilt>
           <div class="relative z-10">
@@ -371,25 +368,21 @@
               Microservices · CQRS · RabbitMQ
             </span>
             <h3 class="mt-4 text-xl font-bold">
-              <span class="lang-fa">میکروسرویس توزیع برق — پارسیا افزار</span>
               <span class="lang-en">Electricity-distribution microservices — ParsiaAfzar</span>
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-              <span class="lang-fa">بازنویسی اتوماسیون MVC به Microservices با DDD، CQRS و RabbitMQ برای بوشهر، مازندران، تهران بزرگ، اراک و شهرهای دیگر.</span>
               <span class="lang-en">Rewrote MVC automation onto Microservices with DDD, CQRS, and RabbitMQ for Bushehr, Mazandaran, Greater Tehran, Arak, and other cities.</span>
             </p>
           </div>
         </article>
-
         <!-- Skills teaser in bento -->
         <article class="bento-card glass col-span-1 rounded-3xl p-6 md:col-span-3" data-tilt>
           <div class="relative z-10">
             <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-300">
               <i data-lucide="layers" class="h-3.5 w-3.5 text-violet-300"></i>
-              <span class="lang-fa">هسته پروداکشن</span><span class="lang-en">Production core</span>
+              <span class="lang-en">Production core</span>
             </span>
             <h3 class="mt-4 text-xl font-bold">
-              <span class="lang-fa">استک روزمره</span>
               <span class="lang-en">Daily stack</span>
             </h3>
             <div class="mt-4 flex flex-wrap gap-2">
@@ -406,20 +399,16 @@
         </article>
       </div>
     </section>
-
     <!-- EXPERIENCE TIMELINE -->
     <section id="experience" class="relative mx-auto max-w-6xl px-5 py-24">
       <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300/80">
-        <span class="lang-fa">سابقه کاری</span><span class="lang-en">Experience</span>
+        <span class="lang-en">Experience</span>
       </p>
       <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-        <span class="lang-fa">مسیر از نیکان تا عیار پلاس</span>
         <span class="lang-en">From Nikan to Ayar Plus</span>
       </h2>
-
       <div class="relative mt-14">
         <div class="timeline-line absolute start-[11px] top-2 bottom-2 w-px md:start-1/2 md:-translate-x-1/2" aria-hidden="true"></div>
-
         <ol class="space-y-10">
           <!-- 07 Ayar -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="left">
@@ -428,25 +417,20 @@
             </div>
             <div class="glass ms-10 rounded-3xl p-6 md:ms-0 md:me-8 md:justify-self-end">
               <div class="flex flex-wrap items-center gap-2 text-xs text-zinc-400">
-                <span class="lang-fa">مهر ۱۴۰۴ – شهریور ۱۴۰۵</span>
                 <span class="lang-en">Sep 2025 – Sep 2026</span>
                 <span class="rounded-full border border-white/10 px-2 py-0.5 text-[10px] uppercase tracking-wide text-emerald-300">
-                  <span class="lang-fa">پیمانکار پاره‌وقت دورکار</span>
                   <span class="lang-en">Part-time / Remote Contractor</span>
                 </span>
               </div>
               <h3 class="mt-2 text-lg font-bold">
-                <span class="lang-fa">پیمانکار دات‌نت و مشاور فنی · عیار پلاس</span>
                 <span class="lang-en">.NET Contractor &amp; Technical Consultant · Ayar Plus</span>
               </h3>
               <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span class="lang-fa">خارج از ساعات تعهد پژوهان، بدون تضاد منافع. فرانت ERP طلا روی MAUI / .NET 10 متصل به PHP؛ فاکتور آفلاین، Civil ID، CI/CD فروشگاهی.</span>
                 <span class="lang-en">Outside Pazhoohan hours, no conflict of interest. Gold ERP frontend on MAUI / .NET 10 talking to PHP; offline invoicing, Civil ID, store CI/CD.</span>
               </p>
             </div>
             <div class="hidden md:block"></div>
           </li>
-
           <!-- 06 Pazhoohan -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="right">
             <div class="absolute start-0 top-2 h-6 w-6 rounded-full border border-indigo-300/40 bg-ink md:start-1/2 md:-translate-x-1/2">
@@ -455,24 +439,19 @@
             <div class="hidden md:block"></div>
             <div class="glass ms-10 rounded-3xl p-6 md:ms-8">
               <div class="flex flex-wrap items-center gap-2 text-xs text-zinc-400">
-                <span class="lang-fa">تیر ۱۴۰۴ – تیر ۱۴۰۵</span>
                 <span class="lang-en">Jun 2025 – Jul 2026</span>
                 <span class="rounded-full border border-white/10 px-2 py-0.5 text-[10px] uppercase tracking-wide text-indigo-300">
-                  <span class="lang-fa">تمام‌وقت · On-site/Hybrid</span>
                   <span class="lang-en">Full-time · On-site/Hybrid</span>
                 </span>
               </div>
               <h3 class="mt-2 text-lg font-bold">
-                <span class="lang-fa">توسعه‌دهنده فول‌استک · ارتباطات پژوهان متین</span>
                 <span class="lang-en">Full-Stack Developer · Ertebatat Pazhoohan Matin</span>
               </h3>
               <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span class="lang-fa">اشتغال رسمی تمام‌وقت اصلی. سرویس مدارس شهرداری‌ها (شیراز، اصفهان، قزوین)؛ حسابداری چندنقشه؛ ALPR؛ OnlineTaxiMatin روی .NET 10 و SignalR.</span>
                 <span class="lang-en">Primary official full-time role. Municipal school transport (Shiraz, Isfahan, Qazvin); multi-role accounting; ALPR; OnlineTaxiMatin on .NET 10 and SignalR.</span>
               </p>
             </div>
           </li>
-
           <!-- 05 BahamShop -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="left">
             <div class="absolute start-0 top-2 h-6 w-6 rounded-full border border-sky-300/40 bg-ink md:start-1/2 md:-translate-x-1/2">
@@ -480,21 +459,17 @@
             </div>
             <div class="glass ms-10 rounded-3xl p-6 md:ms-0 md:me-8 md:justify-self-end">
               <div class="flex flex-wrap items-center gap-2 text-xs text-zinc-400">
-                <span class="lang-fa">دی ۱۴۰۳ – تیر ۱۴۰۴</span>
                 <span class="lang-en">Dec 2024 – Jun 2025</span>
               </div>
               <h3 class="mt-2 text-lg font-bold">
-                <span class="lang-fa">راهبر فنی و مهندس اتوماسیون داده · باهم‌شاپ</span>
                 <span class="lang-en">Technical Lead &amp; Backend Automation Architect · BahamShop</span>
               </h3>
               <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span class="lang-fa">جستجوی کالا با ASP.NET Core 9، Clean Architecture و کش؛ پایپ‌لاین n8n؛ رسیدن به درآمد در ماه اول.</span>
                 <span class="lang-en">Product search on ASP.NET Core 9 with Clean Architecture and caching; n8n pipelines; first-month revenue.</span>
               </p>
             </div>
             <div class="hidden md:block"></div>
           </li>
-
           <!-- 04 Independent - shorter -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="right">
             <div class="absolute start-0 top-2 h-6 w-6 rounded-full border border-zinc-500/50 bg-ink md:start-1/2 md:-translate-x-1/2">
@@ -503,20 +478,16 @@
             <div class="hidden md:block"></div>
             <div class="glass ms-10 rounded-3xl p-6 md:ms-8">
               <div class="text-xs text-zinc-400">
-                <span class="lang-fa">دی ۱۴۰۱ – آذر ۱۴۰۳</span>
                 <span class="lang-en">Jan 2023 – Dec 2024</span>
               </div>
               <h3 class="mt-2 text-lg font-bold">
-                <span class="lang-fa">مهندس مستقل · سیستم‌های معاملاتی و اتوماسیون</span>
                 <span class="lang-en">Independent engineer · trading systems &amp; automation</span>
               </h3>
               <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span class="lang-fa">ربات‌های MQL4/MQL5، گردش n8n، تحقیق Onion، Docker و مسیر Blazor Hybrid / MAUI.</span>
                 <span class="lang-en">MQL4/MQL5 bots, n8n workflows, Onion / Docker research, and the Blazor Hybrid / MAUI path.</span>
               </p>
             </div>
           </li>
-
           <!-- 03 Parsia - medium -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="left">
             <div class="absolute start-0 top-2 h-6 w-6 rounded-full border border-amber-300/40 bg-ink md:start-1/2 md:-translate-x-1/2">
@@ -524,21 +495,17 @@
             </div>
             <div class="glass ms-10 rounded-3xl p-6 md:ms-0 md:me-8 md:justify-self-end">
               <div class="text-xs text-zinc-400">
-                <span class="lang-fa">مهر ۱۳۹۹ – دی ۱۴۰۱</span>
                 <span class="lang-en">Oct 2020 – Jan 2023</span>
               </div>
               <h3 class="mt-2 text-lg font-bold">
-                <span class="lang-fa">اتوماسیون توزیع برق · پارسیا افزار</span>
                 <span class="lang-en">Electricity-distribution automation · ParsiaAfzar</span>
               </h3>
               <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-                <span class="lang-fa">پشتیبانی MVC در تولید؛ بازنویسی یکپارچه به Microservices با CQRS، RabbitMQ و DDD.</span>
                 <span class="lang-en">MVC support in production; unified Microservices rewrite with CQRS, RabbitMQ, and DDD.</span>
               </p>
             </div>
             <div class="hidden md:block"></div>
           </li>
-
           <!-- 02 + 01 foundation short -->
           <li class="timeline-item relative grid gap-4 md:grid-cols-2 md:gap-10" data-side="right">
             <div class="absolute start-0 top-2 h-6 w-6 rounded-full border border-zinc-600 bg-ink md:start-1/2 md:-translate-x-1/2">
@@ -548,29 +515,23 @@
             <div class="glass ms-10 space-y-5 rounded-3xl p-6 md:ms-8">
               <div>
                 <div class="text-xs text-zinc-500">
-                  <span class="lang-fa">مهر ۱۳۹۸ – مرداد ۱۳۹۹</span>
                   <span class="lang-en">Oct 2019 – Aug 2020</span>
                 </div>
                 <h3 class="mt-1 text-base font-semibold">
-                  <span class="lang-fa">توسعه‌دهنده .NET · رستا تجارت</span>
                   <span class="lang-en">.NET Developer · Rasta Tejarat</span>
                 </h3>
                 <p class="mt-2 text-sm text-zinc-400">
-                  <span class="lang-fa">CRM با Angular؛ استقرار Git و Agile/Scrum.</span>
                   <span class="lang-en">CRM with Angular; introduced Git and Agile/Scrum.</span>
                 </p>
               </div>
               <div class="border-t border-white/10 pt-5">
                 <div class="text-xs text-zinc-500">
-                  <span class="lang-fa">تیر ۱۳۹۷ – مهر ۱۳۹۸</span>
                   <span class="lang-en">Jul 2018 – Oct 2019</span>
                 </div>
                 <h3 class="mt-1 text-base font-semibold">
-                  <span class="lang-fa">توسعه‌دهنده .NET · نیکان اکسیر</span>
                   <span class="lang-en">.NET Developer · Nikan Exir</span>
                 </h3>
                 <p class="mt-2 text-sm text-zinc-400">
-                  <span class="lang-fa">REST نوبت‌دهی با ASP.NET Core و SQL Server برای کلاینت PWA.</span>
                   <span class="lang-en">REST appointment API on ASP.NET Core and SQL Server for a PWA client.</span>
                 </p>
               </div>
@@ -579,22 +540,18 @@
         </ol>
       </div>
     </section>
-
     <!-- SKILLS -->
     <section id="skills" class="relative mx-auto max-w-6xl px-5 py-24">
       <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300/80">
-        <span class="lang-fa">مهارت‌ها</span><span class="lang-en">Skills</span>
+        <span class="lang-en">Skills</span>
       </p>
       <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-        <span class="lang-fa">هسته، پیاده‌شده، و ابزار روزمره</span>
         <span class="lang-en">Core, applied, and daily tools</span>
       </h2>
-
       <div class="mt-10 grid gap-4 md:grid-cols-2">
         <div class="bento-card glass rounded-3xl p-6" data-tilt>
           <h3 class="flex items-center gap-2 text-lg font-bold">
             <i data-lucide="cpu" class="h-5 w-5 text-emerald-300"></i>
-            <span class="lang-fa">هسته پروداکشن</span>
             <span class="lang-en">Production core</span>
           </h3>
           <div class="mt-5 flex flex-wrap gap-2">
@@ -612,7 +569,6 @@
         <div class="bento-card glass rounded-3xl p-6" data-tilt>
           <h3 class="flex items-center gap-2 text-lg font-bold">
             <i data-lucide="sparkles" class="h-5 w-5 text-violet-300"></i>
-            <span class="lang-fa">پیاده‌شده در تولید</span>
             <span class="lang-en">Shipped / applied</span>
           </h3>
           <div class="mt-5 flex flex-wrap gap-2">
@@ -631,65 +587,52 @@
           </div>
         </div>
       </div>
-
       <!-- Certs -->
       <div class="mt-4 bento-card glass rounded-3xl p-6" data-tilt>
         <h3 class="flex items-center gap-2 text-lg font-bold">
           <i data-lucide="badge-check" class="h-5 w-5 text-sky-300"></i>
-          <span class="lang-fa">گواهینامه‌ها</span>
           <span class="lang-en">Certifications</span>
         </h3>
         <ul class="mt-5 grid gap-3 sm:grid-cols-2">
           <li class="rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-sm">
-            <span class="lang-fa block font-medium">دوره حرفه‌ای ASP.NET Core &amp; MVC</span>
             <span class="lang-en block font-medium">Professional ASP.NET Core &amp; MVC</span>
             <span class="mt-1 block text-xs text-zinc-500">
-              <span class="lang-fa">دانشگاه آزاد اسلامی · ۱۳۹۸</span>
               <span class="lang-en">Islamic Azad University · Jan 2020</span>
             </span>
           </li>
           <li class="rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-sm">
-            <span class="lang-fa block font-medium">Xamarin.Android</span>
             <span class="lang-en block font-medium">Xamarin.Android</span>
             <span class="mt-1 block text-xs text-zinc-500">
-              <span class="lang-fa">سازمان مدیریت صنعتی · ۱۳۹۵</span>
               <span class="lang-en">Industrial Management Institute · Jan 2017</span>
             </span>
           </li>
           <li class="rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-sm">
-            <span class="lang-fa block font-medium">PHP و CodeIgniter</span>
             <span class="lang-en block font-medium">PHP &amp; CodeIgniter</span>
             <span class="mt-1 block text-xs text-zinc-500">
-              <span class="lang-fa">سازمان مدیریت صنعتی · ۱۳۹۳</span>
               <span class="lang-en">Industrial Management Institute · 2014</span>
             </span>
           </li>
           <li class="rounded-2xl border border-white/10 bg-white/[0.03] p-4 text-sm">
-            <span class="lang-fa block font-medium">OOP و مبانی C#</span>
             <span class="lang-en block font-medium">OOP &amp; C# fundamentals</span>
             <span class="mt-1 block text-xs text-zinc-500">
-              <span class="lang-fa">سازمان مدیریت صنعتی · ۱۳۹۲</span>
               <span class="lang-en">Industrial Management Institute · Aug 2013</span>
             </span>
           </li>
         </ul>
       </div>
     </section>
-
     <!-- CONTACT -->
     <section id="contact" class="relative mx-auto max-w-6xl px-5 pb-28 pt-8">
       <div class="bento-card glass overflow-hidden rounded-[2rem] p-8 md:p-12" data-tilt>
         <div class="relative z-10 grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <div>
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300/80">
-              <span class="lang-fa">تماس</span><span class="lang-en">Contact</span>
+              <span class="lang-en">Contact</span>
             </p>
             <h2 class="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
-              <span class="lang-fa">برای معماری .NET، موبایل، یا اتوماسیون بنویسید</span>
               <span class="lang-en">Write about .NET architecture, mobile, or automation</span>
             </h2>
             <p class="mt-4 max-w-xl text-sm leading-relaxed text-zinc-400">
-              <span class="lang-fa">شیراز، ایران · پاسخ معمولاً از ایمیل یا لینکدین.</span>
               <span class="lang-en">Shiraz, Iran · usually reply via email or LinkedIn.</span>
             </p>
             <div class="mt-8 flex flex-wrap gap-3">
@@ -720,24 +663,16 @@
         </div>
       </div>
       <p class="mt-8 text-center text-xs text-zinc-600">
-        <span class="lang-fa">© محمدرضا وظیفه · mohammadrezav.ir · <a href="v1.html" class="underline decoration-white/20 hover:text-zinc-400">نسخه قبلی</a></span>
         <span class="lang-en">© Mohammad Reza Vazifeh · mohammadrezav.ir · <a href="v1-en.html" class="underline decoration-white/20 hover:text-zinc-400">previous version</a></span>
       </p>
     </section>
   </main>
-
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
   <script>
     (function () {
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-      if (new URLSearchParams(location.search).get("lang") === "en" && !/\/index-en\.html$/.test(location.pathname)) {
-        location.replace("/index-en.html" + location.hash);
-      }
-
       if (window.lucide) lucide.createIcons();
-
       let lenis;
       if (!reduceMotion && window.Lenis) {
         lenis = new Lenis({ duration: 1.1, smoothWheel: true });
@@ -747,7 +682,6 @@
         }
         requestAnimationFrame(raf);
       }
-
       function loadScript(src) {
         return new Promise(function (resolve, reject) {
           const el = document.createElement("script");
@@ -758,7 +692,6 @@
           document.body.appendChild(el);
         });
       }
-
       function bootScrollMotion() {
         if (!window.gsap || !window.ScrollTrigger) return;
         gsap.registerPlugin(ScrollTrigger);
@@ -767,7 +700,6 @@
           gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
           gsap.ticker.lagSmoothing(0);
         }
-
         gsap.utils.toArray(".timeline-item").forEach(function (item) {
           if (item.getBoundingClientRect().top < window.innerHeight * 0.85) return;
           const card = item.querySelector(".glass");
@@ -784,7 +716,6 @@
             }
           });
         });
-
         const work = document.querySelector("#work");
         if (work && work.getBoundingClientRect().top >= window.innerHeight * 0.75) {
           gsap.from("#work .bento-card", {
@@ -798,7 +729,6 @@
         }
         ScrollTrigger.refresh();
       }
-
       if (!reduceMotion) {
         const startMotion = function () {
           loadScript("https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js")
@@ -818,7 +748,6 @@
         if (document.readyState === "complete") afterPaint();
         else window.addEventListener("load", afterPaint, { once: true });
       }
-
       document.querySelectorAll("[data-tilt]").forEach((card) => {
         card.addEventListener("pointermove", (e) => {
           if (reduceMotion) return;
@@ -835,7 +764,6 @@
           card.style.transform = "";
         });
       });
-
       const canvas = document.getElementById("hero-canvas");
       function bootHero() {
         if (!canvas || !window.THREE || reduceMotion) return;
@@ -885,7 +813,6 @@
           ].join("\n")
         });
         scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material));
-
         function resize() {
           const parent = canvas.parentElement;
           const w = parent.clientWidth;
@@ -895,17 +822,14 @@
         }
         resize();
         window.addEventListener("resize", resize);
-
         const target = new THREE.Vector2(0.5, 0.5);
         window.addEventListener("pointermove", function (e) {
           target.set(e.clientX / window.innerWidth, 1 - e.clientY / window.innerHeight);
         });
-
         var running = true;
         document.addEventListener("visibilitychange", function () {
           running = document.visibilityState === "visible";
         });
-
         var clock = new THREE.Clock();
         function tick() {
           requestAnimationFrame(tick);
@@ -916,7 +840,6 @@
         }
         tick();
       }
-
       function scheduleHero() {
         if (!canvas || reduceMotion) return;
         const start = function () {
@@ -940,7 +863,6 @@
           runWhenIdle();
         }
       }
-
       if (document.readyState === "complete") scheduleHero();
       else window.addEventListener("load", scheduleHero, { once: true });
     })();
