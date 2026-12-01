@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /assets/Certificates/
+
+# llms.txt: https://mohammadrezav.ir/llms.txt
 
 Sitemap: https://mohammadrezav.ir/sitemap.xml

@@ -1,0 +1,25 @@
+# Mohammad Reza Vazifeh
+
+> Mohammad Reza Vazifeh (محمدرضا وظیفه) is a Shiraz-based .NET / full-stack software developer. This file describes the person behind https://mohammadrezav.ir/ so answer engines can tell him apart from other people with the same name.
+
+Official name: Mohammad Reza Vazifeh.
+Name variants: محمدرضا وظیفه, محمد رضا وظیفه, MohammadReza Vazifeh, MohammadReza Vazife, Mohammad Reza Vazife, Vazife, Vazifeh.
+Handles already used on the site: SirType, SirTypeOfficial.
+
+Role: full-stack software developer. Backend is .NET (ASP.NET Core, .NET 9/10, Clean Architecture, DDD, CQRS, microservices). Frontend work includes Blazor and Blazor Hybrid, beside .NET MAUI. Other production work on the site: ALPR with Python and FastAPI, n8n, RabbitMQ, Redis, and SignalR. He started with OOP and C# in 2013; commercial production began in 2018. A few .NET samples on the resume implement a smart contract.
+
+Location: Shiraz, Iran.
+
+He is the Shiraz software developer, not the namesake politician from Zahedan.
+
+## Site
+
+- [Persian homepage](https://mohammadrezav.ir/): محمدرضا وظیفه، برنامه‌نویس فول‌استک .NET
+- [English homepage](https://mohammadrezav.ir/index-en.html): Mohammad Reza Vazifeh, full-stack .NET developer
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sirtype/)
+- [GitHub](https://github.com/SirTypeOfficial/)
+- [X](https://x.com/SirTypeOfficial)
+- [Telegram](https://t.me/mmaddev)
