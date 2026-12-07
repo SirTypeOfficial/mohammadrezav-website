@@ -5,6 +5,12 @@
   <script>
     (function () {
       var lang = new URLSearchParams(location.search).get("lang");
+      if (lang) {
+        var robots = document.createElement("meta");
+        robots.name = "robots";
+        robots.content = "noindex, follow";
+        document.head.insertBefore(robots, document.head.firstChild);
+      }
       if (lang === "en") location.replace("/index-en.html" + location.hash);
       else if (lang === "fa") location.replace("/" + location.hash);
     })();
@@ -261,7 +267,7 @@
             <span class="lang-fa">دیدن کارها</span>
             <i data-lucide="arrow-down-right" class="h-4 w-4"></i>
           </a>
-          <a href="downloads/master-resume-fa.pdf" class="lang-fa inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-zinc-100 transition hover:border-white/30 hover:bg-white/10">
+          <a href="downloads/master-resume-fa.pdf" rel="nofollow" class="lang-fa inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-zinc-100 transition hover:border-white/30 hover:bg-white/10">
             دانلود رزومه PDF
             <i data-lucide="download" class="h-4 w-4"></i>
           </a>

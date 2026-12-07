@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /assets/Certificates/
+Disallow: /downloads/*.pdf
+Disallow: /career-hub/tailored-resumes/*.pdf
 
 # llms.txt: https://mohammadrezav.ir/llms.txt
 
